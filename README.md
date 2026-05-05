@@ -2,7 +2,7 @@
 <!-- Header -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=160&section=header&text=Hey,%20I'm%20Log%20👋&fontSize=40&fontColor=ffffff&fontAlignY=55&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=160&section=header&text=Hey,%20I'm%20Juan Cruz Gallo Loreti%20👋&fontSize=40&fontColor=ffffff&fontAlignY=55&animation=fadeIn" width="100%" />
 
 ### Builder · Scraper · Automator · AI Tinkerer
 
@@ -64,8 +64,8 @@
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=YOURUSERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOURUSERNAME&theme=tokyonight&hide_border=true&layout=compact&langs_count=6" />
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=juancruzgalloloreti&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=juancruzgalloloreti&theme=tokyonight&hide_border=true&layout=compact&langs_count=6" />
 
 </div>
 
