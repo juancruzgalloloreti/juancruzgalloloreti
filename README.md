@@ -57,25 +57,6 @@
 🌐  Landing pages, forms & MVPs
 ```
 
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=juancruzgalloloreti&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=juancruzgalloloreti&theme=tokyonight&hide_border=true&layout=compact&langs_count=6" />
-
-</div>
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=juancruzgalloloreti&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
 ## 🧠 How I work
 
 - 🔍 **Research first** — understand the problem before touching any code
