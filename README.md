@@ -1,8 +1,7 @@
-
 <!-- Header -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=160&section=header&text=Hey,%20I'm%20Juan Cruz Gallo Loreti%20👋&fontSize=40&fontColor=ffffff&fontAlignY=55&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=160&section=header&text=Hey,%20I'm%20Juan%20Cruz%20Gallo%20Loreti%20👋&fontSize=28&fontColor=ffffff&fontAlignY=55&animation=fadeIn" width="100%" />
 
 ### Builder · Scraper · Automator · AI Tinkerer
 
@@ -10,8 +9,8 @@
 
 <br/>
 
-[![GitHub followers](https://img.shields.io/github/followers/YOURUSERNAME?style=flat-square&color=6e5494&label=followers&logo=github)](https://github.com/YOURUSERNAME)
-[![Profile views](https://komarev.com/ghpvc/?username=YOURUSERNAME&style=flat-square&color=6e5494)](https://github.com/YOURUSERNAME)
+[![GitHub followers](https://img.shields.io/github/followers/juancruzgalloloreti?style=flat-square&color=6e5494&label=followers&logo=github)](https://github.com/juancruzgalloloreti)
+[![Profile views](https://komarev.com/ghpvc/?username=juancruzgalloloreti&style=flat-square&color=6e5494)](https://github.com/juancruzgalloloreti)
 
 </div>
 
@@ -71,7 +70,7 @@
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOURUSERNAME&theme=tokyonight&hide_border=true" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=juancruzgalloloreti&theme=tokyonight&hide_border=true" />
 
 </div>
 
