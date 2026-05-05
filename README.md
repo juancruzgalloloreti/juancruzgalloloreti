@@ -5,7 +5,7 @@
 
 ### Builder · Scraper · Automator · AI Tinkerer
 
-*I make computers do the boring stuff so I don't have to.*
+*I make do the boring stuff so The computers don't have to.*
 
 <br/>
 
